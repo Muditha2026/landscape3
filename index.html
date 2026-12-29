@@ -186,6 +186,37 @@ footer{text-align:center;color:#82908c;font-size:12px;letter-spacing:2px;padding
 @keyframes homeGlow { 0%,100%{background-position:0% 50%} 50%{background-position:100% 50%} }
 @media(prefers-reduced-motion:reduce){#home .hero:before{animation:none}#home .cta{transition:none}}
 
+
+/* Scenic Colombo home redesign */
+.nav-photo-link{display:inline-flex;align-items:center;padding:10px 16px;border-radius:24px;background:linear-gradient(110deg,#684b9c,#a34e91);color:#fff;text-decoration:none;font-weight:800;font-size:13px;box-shadow:0 5px 16px #684b9c30}
+.nav-photo-link:hover{transform:translateY(-2px);background:linear-gradient(110deg,#51367f,#8d397d)}
+#home .hero{padding:0;display:block;min-height:0;background:#fff;overflow:hidden}
+#home .hero:before{display:none}
+.home-scenic-hero{min-height:clamp(470px,65vw,680px);position:relative;display:flex;align-items:center;justify-content:center;text-align:center;padding:42px 22px;background-image:linear-gradient(90deg,rgba(7,20,38,.58),rgba(7,20,38,.20),rgba(7,20,38,.46)),url('https://vialala-public-files.s3.gra.io.cloud.ovh.net/2024/12/sri-lanka-colombo-4-674f4a7c43760.jpeg');background-size:cover;background-position:center 48%;background-repeat:no-repeat;isolation:isolate}
+.home-scenic-hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(5,17,35,.48),transparent 65%)}
+.scenic-heading{max-width:900px;position:relative;z-index:1}
+#home .scenic-heading .eyebrow{background:#fff1c9eF;color:#684b72;border:1px solid #fff}
+#home .scenic-heading h1{color:white;text-shadow:0 4px 24px #0009,0 2px 3px #0008;font-size:clamp(48px,8vw,86px);margin:22px 0 12px}
+#home .scenic-heading .cta{background:linear-gradient(110deg,#684b9c,#a34e91);border:1px solid #ffffff65}
+#home .scenic-heading .cta.secondary{background:#fff;color:#563b76}
+.home-welcome{padding:30px 24px 34px;text-align:center;background:linear-gradient(135deg,#fff,#fff7f1 55%,#f0f5ff)}
+.home-welcome .subtitle{margin-top:0}
+.home-welcome .lead{max-width:760px}
+.colombo-highlights{margin-top:26px;padding:12px 0 30px;background:linear-gradient(145deg,#f0f8fb,#fff7f0 55%,#f3efff);border:1px solid #fff;border-radius:26px;box-shadow:0 16px 42px #344b6412;overflow:hidden}
+.colombo-highlights .section-head h2{color:#315c75}
+.scenic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding:8px clamp(14px,4vw,34px) 22px}
+.scenic-card{position:relative;min-height:280px;border-radius:20px;overflow:hidden;background:#1b3446;box-shadow:0 12px 28px #243b5025}
+.scenic-card img{display:block;width:100%;height:clamp(230px,32vw,360px);object-fit:cover;transition:transform .5s}
+.scenic-card:hover img{transform:scale(1.045)}
+.scenic-card:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(5,18,32,.88))}
+.scenic-card div{position:absolute;z-index:1;left:22px;right:22px;bottom:18px;color:white}
+.scenic-card h3{font-size:clamp(22px,3vw,30px);margin:0 0 4px;text-shadow:0 2px 8px #0008}
+.scenic-card p{margin:0;color:#f2f5f8;font-size:14px}
+.scenic-gallery-link{text-align:center;padding:4px 16px 20px}
+.scenic-gallery-link .cta{display:inline-block;background:linear-gradient(110deg,#315c75,#6d5a9b)}
+@media(max-width:650px){nav{gap:4px}.nav-photo-link{padding:8px 10px;font-size:12px}.scenic-grid{grid-template-columns:1fr}.scenic-card img{height:245px}.home-scenic-hero{min-height:500px;background-position:center}.scenic-card{min-height:245px}}
+@media(prefers-reduced-motion:reduce){.scenic-card img,.nav-photo-link{transition:none}}
+
 </style>
 </head>
 <body>
@@ -194,24 +225,45 @@ footer{text-align:center;color:#82908c;font-size:12px;letter-spacing:2px;padding
   <nav aria-label="Main navigation">
     <button class="active" data-page="home">Home</button>
     <button data-page="event">Event Details</button>
-    <button data-page="gallery">Photo Page</button>
+    <a class="nav-photo-link" href="https://event.muditha.nl/photographEvent.html">Event Photograph</a>
     <button data-page="committee">Organising Committee</button>
   </nav>
 </div></header>
 <main>
   <section id="home" class="page active">
     <div class="panel hero">
-      <span class="eyebrow">You are warmly invited</span>
-      <h1>Year-End<br>Celebration 2026</h1>
+      <div class="home-scenic-hero" role="img" aria-label="Beautiful Colombo skyline, Port City and ocean scenery">
+        <div class="scenic-overlay"></div>
+        <div class="scenic-heading">
+          <span class="eyebrow">CECB · Project 3 Unit</span>
+          <h1>Year-End<br>Celebration 2026</h1>
       <div class="subtitle">Farewell 2026 · Welcome 2027</div>
       <p class="lead">Let’s come together for a memorable evening of friendship, great food, music and celebration as we say goodbye to 2026 and welcome the New Year 2027!</p>
       <div class="date">WEDNESDAY · 30 DECEMBER 2026</div>
       <p class="lead">An office get-together is a chance to strengthen teamwork, build friendships and improve communication. Beyond our daily work, we can relax, appreciate one another and celebrate what we have achieved together.</p>
-      <div class="actions">
-        <button class="cta" onclick="showPage('event')">View Event Details</button>
-        <button class="cta secondary" onclick="showPage('gallery')">View Photo Page</button>
+          <div class="actions">
+            <button class="cta" onclick="showPage('event')">View Event Details</button>
+            <a class="cta secondary" href="https://event.muditha.nl/photographEvent.html">View Event Photographs ↗</a>
+          </div>
+        </div>
+      </div>
+      <div class="home-welcome">
+        <div class="subtitle">Farewell 2026 · Welcome 2027</div>
+        <p class="lead">Let’s come together for a memorable evening of friendship, great food, music and celebration as we say goodbye to 2026 and welcome the New Year 2027!</p>
+        <div class="date">WEDNESDAY · 30 DECEMBER 2026</div>
+        <p class="lead">An office get-together is a chance to strengthen teamwork, build friendships and improve communication. Beyond our daily work, we can relax, appreciate one another and celebrate what we have achieved together.</p>
       </div>
     </div>
+    <section class="colombo-highlights">
+      <div class="section-head"><span class="eyebrow">The beauty of Colombo</span><h2>A City by the Ocean</h2><p>Discover the vibrant skyline, iconic landmarks and beautiful coastal views surrounding our celebration.</p></div>
+      <div class="scenic-grid">
+        <article class="scenic-card scenic-port"><img src="https://www.portcitycolombo.gov.lk/_next/image?q=75&url=%2F_next%2Fstatic%2Fmedia%2FPort+CIty+Colombo+-+Central+Park.2f6f469c.jpg&w=2048" alt="Port City Colombo Central Park and coastal development" loading="lazy"><div><h3>Port City Colombo</h3><p>A new waterfront destination beside the Indian Ocean.</p></div></article>
+        <article class="scenic-card"><img src="https://cdn.getyourguide.com/image/format%3Dauto%2Cfit%3Dcrop%2Cgravity%3Dcenter%2Cquality%3D60%2Cwidth%3D1200%2Cheight%3D800%2Cdpr%3D2/tour_img/64b6b3a2d63e5.jpeg" alt="Illuminated Colombo Lotus Tower at night" loading="lazy"><div><h3>Lotus Tower</h3><p>An iconic landmark lighting up the Colombo skyline.</p></div></article>
+        <article class="scenic-card"><img src="https://katerblue.com/uploads/0000/552/2022/09/23/mount-lavinia-beach-image-1-1.jpg" alt="Mount Lavinia beach at sunset" loading="lazy"><div><h3>Golden Beaches</h3><p>Beautiful ocean views and tropical sunsets.</p></div></article>
+        <article class="scenic-card"><img src="https://www.worldtravelguide.net/wp-content/uploads/2017/04/Think-SriLanka-Colombo-528830827-AsianDream-copy.jpg" alt="Galle Face Green seaside promenade at sunset" loading="lazy"><div><h3>Galle Face Green</h3><p>Where the city meets the sea.</p></div></article>
+      </div>
+      <div class="scenic-gallery-link"><a class="cta" href="https://event.muditha.nl/photographEvent.html">Explore Event Photographs ↗</a></div>
+    </section>
     <div class="quote">“Stronger friendships, better teamwork, and greater success together!”</div>
   </section>
 
