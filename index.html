@@ -29,6 +29,7 @@ h1{font-size:clamp(40px,7vw,72px);line-height:1.03;letter-spacing:-1.5px;color:v
 .subtitle{font:italic clamp(21px,4vw,30px) Georgia,serif;color:#bd8b36;margin:12px 0}
 .lead{max-width:720px;margin:18px auto;color:var(--muted);font-size:16px;line-height:1.85}
 .date{display:inline-block;margin:20px auto;padding:12px 22px;border-top:1px solid #ddc48f;border-bottom:1px solid #ddc48f;color:#725a31;font-weight:800;letter-spacing:1.3px}
+.event-time{display:inline-flex;align-items:center;gap:10px;margin:0 auto 8px;padding:12px 22px;border:1px solid #ffffffa8;border-radius:40px;background:linear-gradient(110deg,#fff4d9ed,#ffe2f0ed);color:#563b76;font-weight:900;font-size:clamp(15px,2.4vw,20px);letter-spacing:.5px;box-shadow:0 8px 24px #0002}.event-time .time-icon{font-size:23px}
 .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:18px}
 .cta{border:0;border-radius:28px;padding:12px 21px;background:var(--green);color:white;font-weight:800;cursor:pointer;text-decoration:none}
 .cta.secondary{background:#f4ead3;color:#775b2d}
@@ -225,7 +226,7 @@ footer{text-align:center;color:#82908c;font-size:12px;letter-spacing:2px;padding
   <nav aria-label="Main navigation">
     <button class="active" data-page="home">Home</button>
     <button data-page="event">Event Details</button>
-    <a class="nav-photo-link" href="https://event.muditha.nl/photographEvent.html">Event Photograph</a>
+    <a class="nav-photo-link" href="https://event.muditha.nl/photographEvent.html" target="_blank" rel="noopener">Event Photograph</a>
     <button data-page="committee">Organising Committee</button>
   </nav>
 </div></header>
@@ -240,10 +241,11 @@ footer{text-align:center;color:#82908c;font-size:12px;letter-spacing:2px;padding
       <div class="subtitle">Farewell 2026 · Welcome 2027</div>
       <p class="lead">Let’s come together for a memorable evening of friendship, great food, music and celebration as we say goodbye to 2026 and welcome the New Year 2027!</p>
       <div class="date">WEDNESDAY · 30 DECEMBER 2026</div>
+      <div class="event-time"><span class="time-icon">🕕</span> EVENT TIME&nbsp; 6:45 PM – 11:00 PM</div>
       <p class="lead">An office get-together is a chance to strengthen teamwork, build friendships and improve communication. Beyond our daily work, we can relax, appreciate one another and celebrate what we have achieved together.</p>
           <div class="actions">
             <button class="cta" onclick="showPage('event')">View Event Details</button>
-            <a class="cta secondary" href="https://event.muditha.nl/photographEvent.html">View Event Photographs ↗</a>
+            <a class="cta secondary" href="https://event.muditha.nl/photographEvent.html" target="_blank" rel="noopener">View Event Photographs ↗</a>
           </div>
         </div>
       </div>
@@ -262,7 +264,7 @@ footer{text-align:center;color:#82908c;font-size:12px;letter-spacing:2px;padding
         <article class="scenic-card"><img src="https://katerblue.com/uploads/0000/552/2022/09/23/mount-lavinia-beach-image-1-1.jpg" alt="Mount Lavinia beach at sunset" loading="lazy"><div><h3>Golden Beaches</h3><p>Beautiful ocean views and tropical sunsets.</p></div></article>
         <article class="scenic-card"><img src="https://www.worldtravelguide.net/wp-content/uploads/2017/04/Think-SriLanka-Colombo-528830827-AsianDream-copy.jpg" alt="Galle Face Green seaside promenade at sunset" loading="lazy"><div><h3>Galle Face Green</h3><p>Where the city meets the sea.</p></div></article>
       </div>
-      <div class="scenic-gallery-link"><a class="cta" href="https://event.muditha.nl/photographEvent.html">Explore Event Photographs ↗</a></div>
+      <div class="scenic-gallery-link"><a class="cta" href="https://event.muditha.nl/photographEvent.html" target="_blank" rel="noopener">Explore Event Photographs ↗</a></div>
     </section>
     <div class="quote">“Stronger friendships, better teamwork, and greater success together!”</div>
   </section>
